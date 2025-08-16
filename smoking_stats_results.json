@@ -1,0 +1,162 @@
+{
+  "overall_paired": [
+    {
+      "Unit": "Engagement",
+      "N": 249,
+      "Pre_Mean": 1.8206157965194112,
+      "Post_Mean": 2.6492637215528787,
+      "Mean_Diff": 0.8286479250334675,
+      "t": -12.404332355209204,
+      "p": 8.236140298052813e-28
+    },
+    {
+      "Unit": "Satisfaction",
+      "N": 249,
+      "Pre_Mean": 3.9504685408299864,
+      "Post_Mean": 4.427041499330657,
+      "Mean_Diff": 0.4765729585006704,
+      "t": -15.302898321092318,
+      "p": 1.1310974114282562e-37
+    }
+  ],
+  "overall_group": [
+    {
+      "Unit": "Engagement",
+      "N_Intervention": 157,
+      "N_Control": 92,
+      "Intervention_MeanChange": 1.29723991507431,
+      "Control_MeanChange": 0.028985507246376815,
+      "Mean_Diff": 1.2682544078279332,
+      "t": 14.341371991911199,
+      "p": 1.3593432612055612e-31
+    },
+    {
+      "Unit": "Satisfaction",
+      "N_Intervention": 157,
+      "N_Control": 92,
+      "Intervention_MeanChange": 0.7176220806794057,
+      "Control_MeanChange": 0.06521739130434787,
+      "Mean_Diff": 0.6524046893750578,
+      "t": 14.160095748191985,
+      "p": 3.1724583373276436e-33
+    }
+  ],
+  "joblevel_paired": [
+    {
+      "Unit": "Engagement | Director",
+      "N": 24,
+      "Pre_Mean": 1.4861111111111114,
+      "Post_Mean": 2.4583333333333335,
+      "Mean_Diff": 0.9722222222222221,
+      "t": -4.081879299563307,
+      "p": 0.00045896248799253347
+    },
+    {
+      "Unit": "Satisfaction | Director",
+      "N": 24,
+      "Pre_Mean": 4.180555555555555,
+      "Post_Mean": 4.597222222222222,
+      "Mean_Diff": 0.41666666666666696,
+      "t": -5.501196042201809,
+      "p": 1.3573320078129319e-05
+    },
+    {
+      "Unit": "Engagement | Junior",
+      "N": 169,
+      "Pre_Mean": 1.90138067061144,
+      "Post_Mean": 2.6745562130177514,
+      "Mean_Diff": 0.7731755424063114,
+      "t": -10.00918385185855,
+      "p": 8.628272054171619e-19
+    },
+    {
+      "Unit": "Satisfaction | Junior",
+      "N": 169,
+      "Pre_Mean": 3.8264299802761346,
+      "Post_Mean": 4.347140039447733,
+      "Mean_Diff": 0.5207100591715981,
+      "t": -12.819353789444591,
+      "p": 1.1284573165772017e-26
+    },
+    {
+      "Unit": "Engagement | Manager",
+      "N": 56,
+      "Pre_Mean": 1.7202380952380953,
+      "Post_Mean": 2.6547619047619047,
+      "Mean_Diff": 0.9345238095238093,
+      "t": -6.061739094605097,
+      "p": 1.2785473970848028e-07
+    },
+    {
+      "Unit": "Satisfaction | Manager",
+      "N": 56,
+      "Pre_Mean": 4.226190476190476,
+      "Post_Mean": 4.595238095238095,
+      "Mean_Diff": 0.3690476190476186,
+      "t": -6.8974094720947665,
+      "p": 5.554194959790998e-09
+    }
+  ],
+  "joblevel_group": [
+    {
+      "Unit": "Engagement | Director",
+      "N_Intervention": 15,
+      "N_Control": 9,
+      "Intervention_MeanChange": 1.533333333333333,
+      "Control_MeanChange": 0.03703703703703703,
+      "Mean_Diff": 1.496296296296296,
+      "t": 4.986297379808847,
+      "p": 0.00018236435887451855
+    },
+    {
+      "Unit": "Satisfaction | Director",
+      "N_Intervention": 15,
+      "N_Control": 9,
+      "Intervention_MeanChange": 0.5333333333333335,
+      "Control_MeanChange": 0.22222222222222218,
+      "Mean_Diff": 0.31111111111111134,
+      "t": 1.9045289883716454,
+      "p": 0.08143714882253973
+    },
+    {
+      "Unit": "Engagement | Junior",
+      "N_Intervention": 106,
+      "N_Control": 63,
+      "Intervention_MeanChange": 1.2044025157232703,
+      "Control_MeanChange": 0.04761904761904763,
+      "Mean_Diff": 1.1567834681042226,
+      "t": 11.094401274210535,
+      "p": 5.3935690925477443e-20
+    },
+    {
+      "Unit": "Satisfaction | Junior",
+      "N_Intervention": 106,
+      "N_Control": 63,
+      "Intervention_MeanChange": 0.7955974842767298,
+      "Control_MeanChange": 0.05820105820105822,
+      "Mean_Diff": 0.7373964260756716,
+      "t": 13.143563330185462,
+      "p": 1.8712559696286173e-27
+    },
+    {
+      "Unit": "Engagement | Manager",
+      "N_Intervention": 36,
+      "N_Control": 20,
+      "Intervention_MeanChange": 1.4722222222222223,
+      "Control_MeanChange": -0.03333333333333334,
+      "Mean_Diff": 1.5055555555555558,
+      "t": 7.622447858064634,
+      "p": 1.114974642755272e-09
+    },
+    {
+      "Unit": "Satisfaction | Manager",
+      "N_Intervention": 36,
+      "N_Control": 20,
+      "Intervention_MeanChange": 0.5648148148148149,
+      "Control_MeanChange": 0.01666666666666681,
+      "Mean_Diff": 0.548148148148148,
+      "t": 6.558652667509482,
+      "p": 7.234904977811357e-08
+    }
+  ]
+}
